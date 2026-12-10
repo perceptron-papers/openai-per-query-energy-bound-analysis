@@ -1,0 +1,84 @@
+{
+  "measures": {
+    "electricity": {
+      "unit": "Wh",
+      "median": 0.33,
+      "mean": 2.9,
+      "p90": 2.7,
+      "top10_min_share": 0.5706896551724138,
+      "top10_min_average": 16.549999999999997,
+      "top10_min_average_over_median": 50.15151515151514,
+      "rounding_worst_case_share": 0.5552631578947368,
+      "mean_over_median": 8.787878787878787
+    },
+    "water_at_data_center": {
+      "unit": "mL",
+      "median": 0.002,
+      "mean": 0.97,
+      "p90": 1.0,
+      "top10_min_share": 0.5865979381443298,
+      "top10_min_average": 5.6899999999999995,
+      "top10_min_average_over_median": 2844.9999999999995,
+      "rounding_worst_case_share": 0.5634715025906736,
+      "mean_over_median": 485.0
+    },
+    "water_to_generate_electricity_us": {
+      "unit": "mL",
+      "median": 0.91,
+      "mean": 11.0,
+      "p90": 11.0,
+      "top10_min_share": 0.5586363636363636,
+      "top10_min_average": 61.449999999999996,
+      "top10_min_average_over_median": 67.52747252747253,
+      "rounding_worst_case_share": 0.5183333333333332,
+      "mean_over_median": 12.087912087912088
+    },
+    "emissions_us": {
+      "unit": "g CO2e",
+      "median": 0.15,
+      "mean": 1.5,
+      "p90": 1.5,
+      "top10_min_share": 0.5499999999999999,
+      "top10_min_average": 8.249999999999998,
+      "top10_min_average_over_median": 54.99999999999999,
+      "rounding_worst_case_share": 0.5189655172413792,
+      "mean_over_median": 10.0
+    }
+  },
+  "audit": {
+    "TV watts implied by median (0.33 Wh / 15 s)": 79.2,
+    "TV watts implied by mean (2.9 Wh / 120 s)": 87.0,
+    "TV watts implied by p90 (2.7 Wh / 120 s)": 81.0,
+    "bottle mL from median (250000 x 0.002)": 500.0,
+    "bottle mL from p90 (500 x 1.0)": 500.0,
+    "shower L from median (30M x 0.002 mL)": 60.0,
+    "shower L from p90 (60000 x 1.0 mL)": 60.0,
+    "microwave W from median (51 x 0.33 Wh in 1 min)": 1009.8000000000001,
+    "microwave W from mean (6 x 2.9 Wh in 1 min)": 1044.0,
+    "coffee Wh from median (364 x 0.33)": 120.12,
+    "coffee Wh from mean (40 x 2.9)": 116.0,
+    "dryer Wh from median (9700 x 0.33)": 3201.0,
+    "dryer Wh from mean (1100 x 2.9)": 3190.0,
+    "driver kg CO2e/day from median (58000 x 0.15 g)": 8.7,
+    "driver kg CO2e/day from mean (5800 x 1.5 g)": 8.7,
+    "1B queries at mean, GWh": 2.9,
+    "implied U.S. home TV GWh/day if 2.9 GWh is 3%": 96.66666666666667
+  },
+  "budgets": {
+    "agent_fleet_100k": {
+      "median_kwh": 33.0,
+      "mean_kwh": 290.0,
+      "p90_kwh": 270.0,
+      "mean_over_median": 8.787878787878787,
+      "p90_over_median": 8.181818181818182
+    },
+    "one_million": {
+      "median_kwh": 330.0,
+      "mean_kwh": 2900.0,
+      "p90_kwh": 2700.0,
+      "mean_over_median": 8.787878787878787,
+      "p90_over_median": 8.181818181818182
+    }
+  },
+  "training_wh_per_query": 2.43
+}
